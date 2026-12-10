@@ -68,3 +68,13 @@ MIT License
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request！
+
+---
+
+> **归档说明 / Archive Notice**：本项目为早期网速监控版本（`Nspm26` 前身），最新演进版本与融合能力请移步 [**MemoryGuard**](https://github.com/Funning0423/MemoryGuard)。
+
+## ⚖️ 许可、不可商用与免责声明 · License, Non-Commercial Use & Disclaimer
+
+- **上游开源保留 · Upstream Attribution**：本仓库包含基于 MIT 协议的 `NetSpeedMonitor` 代码，原代码部分继续遵循 [`NetSpeedMonitor/LICENSE`](./NetSpeedMonitor/LICENSE)（MIT License, Copyright (c) 2024 NetSpeedMonitor）。
+- **新增内容非商用许可 · Non-Commercial License for Additions**：本仓库中由作者（`Funning0423`）新增的改动与文档采用根目录 [Non-Commercial License](./LICENSE)，**仅限个人学习、研究与非商业使用**，未经书面授权禁止商业使用。
+- **免责声明 · Disclaimer**：本项目按 **“现状（AS IS）”** 提供，不附带任何明示或暗示担保，使用风险由使用者自行承担。
